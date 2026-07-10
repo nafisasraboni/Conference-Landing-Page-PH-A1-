@@ -1,3 +1,4 @@
+/*Navbar design*/
 .container {
     display: flex;
     justify-content: space-between;
@@ -32,4 +33,12 @@
     border-radius: 20px;
     font-size: 1.4rem;
     cursor: pointer;
+}
+/*Hero section design*/
+.hero-banner{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),url(../assets/banner.jpg);
+    background-color: rgb(32, 29, 29);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
 }
