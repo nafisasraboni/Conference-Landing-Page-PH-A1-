@@ -1,12 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevConf2026</title>
     <link rel="stylesheet" href="./styles/style.css">
-
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1800px;
+            margin: auto;
+            padding: 20px 20px;
+        }
+        .nav_Menu{
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            font-size: 1.8rem;
+        }
+        .nav_Menu li{
+            padding: 20px;
+        }
+        .nav_Menu li:hover{
+            cursor:pointer;
+            background-color: rgb(8, 47, 75);
+            color:white
+        }
+        .common-btn{
+            background-color: rgb(6, 29, 45);
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            border-radius: 20px;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
     <header>
         <nav class="container">
@@ -14,20 +48,21 @@
                 <img src="./assets/logo.png" alt="Logo">
             </div>
             <div>
-                <ul>
-                <li>Speakers</li>
-                <li>Schedule</li>
-                <li>Tracks</li>
-                <li>Venue</li>
-                <li>Blog</li>
+                <ul class="nav_Menu">
+                    <li>Speakers</li>
+                    <li>Schedule</li>
+                    <li>Tracks</li>
+                    <li>Venue</li>
+                    <li>Blog</li>
                 </ul>
             </div>
             <div>
-                <button>Register Now</button>
+                <button class="common-btn">Register Now</button>
             </div>
 
         </nav>
     </header>
-    
+
 </body>
+
 </html>
