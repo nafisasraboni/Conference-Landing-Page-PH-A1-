@@ -35,6 +35,9 @@
     font-size: 1.4rem;
     cursor: pointer;
 }
+.common-btn:hover{
+    background-color: rgb(3, 39, 64);
+}
 
 /*Hero section design*/
 .hero-banner {
