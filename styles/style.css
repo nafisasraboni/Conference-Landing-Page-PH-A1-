@@ -3,7 +3,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    max-width: 1800px;
+    max-width: 1200px;
     margin: auto;
     padding: 20px 0px;
     margin-bottom: 0;
@@ -35,7 +35,8 @@
     font-size: 1.4rem;
     cursor: pointer;
 }
-.common-btn:hover{
+
+.common-btn:hover {
     background-color: rgb(3, 39, 64);
 }
 
@@ -46,7 +47,7 @@
     height: 100vh;
     background-size: cover;
     background-position: center;
-    margin-top:0px;
+    margin-top: 0px;
 }
 
 .hero-content {
@@ -63,14 +64,16 @@
     text-align: center;
     margin-top: 200px;
 }
-.hero-content p{
+
+.hero-content p {
     font-family: "Inter", sans-serif;
     color: white;
     font-size: 1.4rem;
     text-align: center;
 
 }
-.hero-content button{
+
+.hero-content button {
     width: 300px;
     cursor: pointer;
     margin-top: 500px;
@@ -78,58 +81,174 @@
 }
 
 /*Meet the Speakers Section*/
-.speaker-parent{
+.speaker-parent {
     max-width: 1800px;
     margin: auto;
     margin-top: 80px;
 }
 
-.section-title{
-    text-align:center;
-    font-size:3rem;
-    font-family:"Inter",sans-serif;
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Inter", sans-serif;
 }
 
-.speaker-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:30px;
+.speaker-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
 }
 
-.speaker-card{
-    background:#fff;
-    border:1px solid #e8e8e8;
-    border-radius:15px;
+.speaker-card {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 15px;
 }
 
-.speaker-card img{
-    width:100%;
-    display:block;
+.speaker-card img {
+    width: 100%;
+    display: block;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
 }
 
-.speaker-content{
-    padding:18px;
+.speaker-content {
+    padding: 18px;
 }
 
-span{
-    display:block;
-    color:#2f63ff;
-    font-size:13px;
-    font-weight:600;
-    margin-bottom:10px;
-}
-.speaker-content h3{
-    font-size:28px;
-    margin-bottom:8px;
-    font-family:"Inter",sans-serif;
+span {
+    display: block;
+    color: #2f63ff;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
 
-.speaker-content p{
-    color:#434141;
-    font-size:18px;
+.speaker-content h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    font-family: "Inter", sans-serif;
+}
+
+.speaker-content p {
+    color: #434141;
+    font-size: 18px;
 }
 
 /* pricing section */
+.pricing-parent {
+    max-width: 1800px;
+    margin: auto;
+    padding-bottom: 90px;
+
+}
+
+.pricing-parent h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    padding: 130px 0px 0px 0px;
+    font-family: "Inter", sans-serif;
+}
+
+.pricing-parent p {
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    padding: 0px 0px 50px 0px;
+}
+
+.price {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 20px;
+    gap: 100px;
+}
+
+.pro-btn {
+    background-color: rgb(10, 113, 186);
+    color: white;
+    border: none;
+    padding: 15px 120px;
+    border-radius: 20px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+.pro-btn:hover {
+    background-color: rgb(3, 39, 64);
+}
+
+.stand-btn {
+    background-color: rgb(255, 255, 255);
+    color: rgb(10, 113, 186);
+    border: 2px solid rgb(10, 113, 186);
+    padding: 15px 90px;
+    border-radius: 20px;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.stand-btn:hover {
+    background-color: rgb(3, 39, 64);
+    color: white;
+    border: 1px solid black;
+}
+
+.cont-btn {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 15px 90px;
+    border-radius: 20px;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.cont-btn:hover {
+    background-color: rgb(3, 31, 51);
+    color: white;
+}
+
+.card {
+    background-color: rgb(246, 227, 227);
+    border-radius: 20px;
+    padding: 40px 30px;
+    border: 1px solid black;
+    font-family: "Inter", sans-serif;
+}
+
+.card:hover {
+    background-color: rgb(2, 13, 25);
+    color: white;
+}
+
+.card-2 {
+    background-color: rgb(2, 13, 25);
+    color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    border: 1px solid black;
+    font-family: "Inter", sans-serif;
+    box-shadow: 10px 10px 30px black;
+}
+
+.card-2:hover {
+    background-color: rgb(151, 218, 255);
+    color: rgb(0, 0, 0);
+}
+
+.card-3 {
+    background-color: rgb(246, 227, 227);
+    border-radius: 20px;
+    padding: 40px 30px;
+    border: 1px solid black;
+    font-family: "Inter", sans-serif;
+}
+
+.card-3:hover {
+    background-color: rgb(5, 20, 31);
+    color: white;
+}
 
