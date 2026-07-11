@@ -12,10 +12,11 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
     <style>
-        .pricing-parent{
+        .pricing-parent {
             max-width: 1800px;
             margin: auto;
         }
+
         .pricing-parent h1 {
             text-align: center;
             font-size: 36px;
@@ -29,13 +30,57 @@
             font-family: "Inter", sans-serif;
             padding: 0px 0px 50px 0px;
         }
-        .price{
-            display: grid ;
-            grid-template-columns: repeat(3,1fr);
+
+        .price {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             gap: 30px;
             padding: 0 20px;
         }
 
+        .pro-btn {
+            background-color: rgb(10, 113, 186);
+            color: white;
+            border: none;
+            padding: 15px 120px;
+            border-radius: 20px;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        .pro-btn:hover {
+            background-color: rgb(3, 39, 64);
+        }
+
+        .stand-btn {
+            background-color: rgb(255, 255, 255);
+            color: rgb(10, 113, 186);
+            border: 2px solid rgb(10, 113, 186);
+            padding: 15px 90px;
+            border-radius: 20px;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        .stand-btn:hover {
+            background-color: rgb(3, 39, 64);
+            color: white;
+        }
+
+        .cont-btn {
+            background-color: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+            border: 2px solid rgb(0, 0, 0);
+            padding: 15px 90px;
+            border-radius: 20px;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        .cont-btn:hover {
+            background-color: rgb(3, 39, 64);
+            color: white;
+        }
     </style>
 </head>
 
@@ -146,7 +191,7 @@
                         <li>Digital recordings (30 days)</li>
                     </ul>
                 </div>
-                <button>Get Standard</button>
+                <button class="stand-btn">Get Standard</button>
 
             </article>
 
@@ -166,7 +211,7 @@
                     </ul>
 
                 </div>
-                <button class="common-btn">Get Pro</button>
+                <button class="pro-btn">Get Pro</button>
             </article>
 
             <article class="card-3">
@@ -184,7 +229,7 @@
                         <li>Priority customer support</li>
                     </ul>
                 </div>
-                <button>Contact Us</button>
+                <button class="cont-btn">Contact Us</button>
             </article>
 
         </section>
