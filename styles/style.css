@@ -9,7 +9,6 @@ body{
     align-items: center;
     max-width:1400px;
     margin: auto;
-    margin-bottom: 0;
 }
 
 .nav_Menu {
@@ -309,7 +308,6 @@ footer{
     display:flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 20px;
 }
 .icon{
     display: flex;
