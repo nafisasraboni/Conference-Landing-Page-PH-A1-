@@ -9,7 +9,6 @@ body{
     align-items: center;
     max-width:1400px;
     margin: auto;
-    padding: 20px 0px;
     margin-bottom: 0;
 }
 
@@ -17,7 +16,7 @@ body{
     list-style: none;
     display: flex;
     gap: 30px;
-    font-size: 1.8rem;
+    font-size: 1.4rem;
 }
 
 .nav_Menu li {
@@ -292,6 +291,8 @@ body{
 .card-3 p{
     text-align: left;
 }
+/*Ai section*/
+
 
 
 
@@ -300,7 +301,7 @@ body{
 /* Footer section */
 footer{
     background-color: rgb(3, 39, 64);
-    padding: 40px;
+    padding: 10px;
 }
 .footer-content{
     max-width: 1400px;
@@ -333,5 +334,5 @@ footer{
     display:flex;
     justify-content: space-between;
     align-items: center;
-    gap: 30px;
+    gap: 20px;
 }
