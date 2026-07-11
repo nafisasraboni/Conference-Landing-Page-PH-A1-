@@ -211,12 +211,16 @@ body{
     border-radius: 20px;
     font-size: 1.4rem;
     cursor: pointer;
-    margin-left: 15px;
 }
 
 .cont-btn:hover {
     background-color: rgb(3, 31, 51);
     color: white;
+}
+
+.stand-btn,.pro-btn,.cont-btn{
+    display: block;
+    margin: 20px auto 0;
 }
 
 .card {
