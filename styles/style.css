@@ -290,12 +290,130 @@ body{
 .card-3 p{
     text-align: left;
 }
+
 /*Ai section*/
+.devquest-arena{
+    max-width: 1400px;
+    margin: 120px auto;
+    font-family: "Inter", sans-serif;
+}
 
+.arena-heading{
+    text-align: center;
+    margin-bottom: 70px;
+}
 
+.arena-heading h2{
+    font-size: 3.3rem;
+    color: #07182d;
+    margin-bottom: 20px;
+}
 
+.arena-heading p{
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.8;
+    width: 900px;
+    margin: auto;
+}
 
+.arena-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 35px;
+}
 
+.arena-card:first-child{
+    grid-column: 1 / span 2;
+}
+
+.arena-card{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 0px 10px 30px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.arena-card:hover{
+    box-shadow: 0px 20px 45px rgba(0,0,0,.15);
+}
+
+.arena-card h3{
+    font-size: 2rem;
+    color: #07182d;
+    margin-bottom: 20px;
+}
+
+.arena-card p{
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+.arena-card ul{
+    margin-top: 25px;
+    margin-bottom: 30px;
+    padding-left: 25px;
+}
+
+.arena-card li{
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.arena-card button{
+    margin-top: 20px;
+    background: #0a71ba;
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    font-size: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.arena-card button:hover{
+    background: #07182d;
+}
+
+.arena-card strong{
+    color:#07182d;
+}
+
+.arena-card:first-child{
+    background: linear-gradient(135deg,#07182d,#0a71ba);
+    color: white;
+}
+
+.arena-card:first-child h3{
+    color:white;
+}
+
+.arena-card:first-child p{
+    color:#ececec;
+}
+
+.arena-card:first-child li{
+    color:white;
+}
+
+.arena-card:first-child strong{
+    color:#ffffff;
+}
+
+.arena-card:first-child button{
+    background:white;
+    color:#07182d;
+    font-weight:600;
+}
+
+.arena-card:first-child button:hover{
+    background:#dceeff;
+}
 
 /* Footer section */
 footer{
