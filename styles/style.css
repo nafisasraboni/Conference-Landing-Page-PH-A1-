@@ -292,3 +292,46 @@ body{
 .card-3 p{
     text-align: left;
 }
+
+
+
+
+
+/* Footer section */
+footer{
+    background-color: rgb(3, 39, 64);
+    padding: 40px;
+}
+.footer-content{
+    max-width: 1400px;
+    margin: auto;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.icon{
+    display: flex;
+    gap: 40px;
+    font-size: 1.2rem;
+    color: aliceblue;
+}
+.footer-content img{
+    font-size: 1.2rem;
+}
+.copyright{
+    max-width: 1400px;
+    margin:auto;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    color: white;
+    font-family: "Inter", sans-serif;;
+}
+.right-side{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
