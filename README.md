@@ -1,7 +1,7 @@
 # Conference-Landing-Page(PH-A1)
 # 🚀 DevConf 2026
 
-A modern and responsive developer conference landing page built using **HTML** and **CSS** as part of my Web Development Assignment.
+A modern developer conference landing page built using **HTML** and **CSS** as part of my Web Development Assignment.
 
 ## 🌐 Live Demo
 
