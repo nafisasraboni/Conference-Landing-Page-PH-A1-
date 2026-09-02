@@ -1,63 +1,53 @@
-# Conference-Landing-Page(PH-A1)
-# 🚀 DevConf 2026
+# 🚀 DevConf 2026 - Developer Conference Landing Page
 
-A modern developer conference landing page built using **HTML** and **CSS** as part of my Web Development Assignment.
+A modern, clean, and responsive developer conference landing page built using HTML5 and CSS3 as part of my Web Development Assignment.
 
-## 🌐 Live Demo
-
-Add your GitHub Pages link here:
-
-```text
-https://nafisasraboni.github.io/Conference-Landing-Page-PH-A1-/
-```
+🔗 **Live Demo:** https://nafisasraboni.github.io/Conference-Landing-Page-PH-A1-/
 
 ---
 
 ## 📌 Project Overview
 
-DevConf 2026 is a landing page for a fictional developer conference. The website follows the assignment requirements and includes a clean, modern, and user-friendly interface.
+DevConf 2026 is a tech conference landing page designed with a user-friendly interface to showcase event details, speakers, ticket packages, and interactive challenges. The project demonstrates core frontend layout techniques including CSS Flexbox and Grid.
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-- 🧭 Navigation Bar
-- 🎯 Hero Banner with Background Image and Dark Overlay
-- 👨‍💻 Meet the Speakers Section
-- 💳 Pricing Plans (Standard, Pro, Team)
-- ⚔️ DevQuest Arena (AI Challenge Section)
-  - AI vs Human: Code & Bug Hunt Showdown
-  - Networking Matchmaker
-  - DevQuest Challenge
-- 📱 Modern Footer with Social Media Icons
-
----
-
-## 🤖 AI Challenge Section
-
-For the AI challenge, I created a custom section called **DevQuest Arena**.
-
-It includes:
-
-- **AI vs Human: Code & Bug Hunt Showdown**
-  - A human developer and an AI solve the same programming challenge.
-  - Both write code, find bugs, fix them, and explain their approach.
-  - The audience decides who demonstrated the better problem-solving strategy.
-
-- **Networking Matchmaker**
-  - Helps attendees connect with developers who share similar technical interests.
-
-- **DevQuest Challenge**
-  - Visitors complete conference activities to earn a DevQuest Champion Badge and exclusive rewards.
+- 🧭 **Navigation Bar:** Clean header with logo and navigation links.
+- 🎯 **Hero Banner:** Eye-catching hero section featuring a background image and dark overlay.
+- 👨‍💻 **Meet the Speakers:** Grid layout presenting keynote speakers and tech leaders.
+- 💳 **Pricing Plans:** Clear comparison cards for Standard, Pro, and Team passes.
+- 📱 **Footer:** Modern footer section with social media links and helpful references.
+- 🤖 **DevQuest Arena (AI Challenge Section):**
+  - **AI vs Human Showdown:** Code & Bug Hunt competition between a developer and AI.
+  - **Networking Matchmaker:** Connects attendees based on shared technical interests.
+  - **DevQuest Challenge:** Interactive tasks allowing visitors to earn a DevQuest Champion Badge.
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Main Technologies Used
 
-- HTML5
-- CSS3
-- Google Fonts
-- Font Awesome Icons
+- **Markup:** HTML5
+- **Styling:** CSS3 (Flexbox, Grid, Custom Properties)
+- **Typography & Icons:** Google Fonts, Font Awesome Icons
+- **Deployment:** GitHub Pages
+
+---
+
+## 🤖 AI Prompt
+
+The AI-generated section (**DevQuest Arena**) was created with the help of ChatGPT.
+
+The prompt used for generating this section is included in the **PROMPTS.md** file.
+
+---
+
+## 📦 Dependencies & Resources
+
+- **Fonts:** Google Fonts (https://fonts.google.com/)
+- **Icons:** Font Awesome (https://fontawesome.com/)
+- **Documentation:** PROMPTS.md (Contains AI prompts used during development)
 
 ---
 
@@ -80,30 +70,34 @@ DevConf2026/
 
 ---
 
+## ⚙️ How to Run Locally
+
+1. **Clone the repository:**
+   git clone https://github.com/nafisasraboni/Conference-Landing-Page-PH-A1-.git
+
+2. **Navigate to the project directory:**
+   cd Conference-Landing-Page-PH-A1-
+
+3. **Open in Browser:**
+   Simply double-click the index.html file or run it using VS Code Live Server at http://127.0.0.1:5500/
+
+---
+
 ## 📖 What I Learned
 
-Through this project, I practiced:
-
-- HTML page structure
-- CSS Flexbox
-- CSS Grid
-- Positioning
-- Hover Effects
-- Background Images & Overlay
-- Card Layout Design
-- Typography
-- Git & GitHub
-- GitHub Pages Deployment
+- Designing web pages using structural HTML5 semantic elements.
+- Utilizing CSS Flexbox and Grid for responsive card layouts.
+- Implementing positioning, hover state animations, and background image dark overlays.
+- Managing code versions with Git and deploying sites through GitHub Pages.
 
 ---
 
-## 🤖 AI Prompt
+## 🔗 Live & Relevant Links
 
-The AI-generated section (**DevQuest Arena**) was created with the help of ChatGPT.
+- **Live Site:** https://nafisasraboni.github.io/Conference-Landing-Page-PH-A1-/
+- **GitHub Repository:** https://github.com/nafisasraboni/Conference-Landing-Page-PH-A1-
+- **Author Profile:** https://github.com/nafisasraboni
 
-The prompt used for generating this section is included in the **PROMPTS.md** file.
-
----
 
 ## 👩‍💻 Author
 
